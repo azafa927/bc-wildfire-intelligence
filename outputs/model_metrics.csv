@@ -1,0 +1,6 @@
+Model,MAE,RMSE,R²
+Holt-Winters,68.76,127.42,0.41
+SARIMA,69.61,128.31,0.4
+Random Forest,79.44,159.36,0.08
+Linear Regression,82.07,144.15,0.25
+XGBoost,83.92,165.8,0.01
